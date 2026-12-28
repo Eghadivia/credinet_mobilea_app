@@ -3,6 +3,23 @@
 /node_modules
 /build
 
+
+
+# Android generated files
+android/app/build/
+android/build/
+android/.gradle/
+android/app/.cxx/
+android/local.properties
+android/local.properties.save
+
+# iOS generated files
+ios/Pods/
+ios/build/
+
+# General
+build/
+dist/
 # Logs
 logs
 *.log

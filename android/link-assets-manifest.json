@@ -1,0 +1,25 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "assets/fonts/GoogleSansFlex-Bold.ttf",
+      "sha1": "8bedbea85ec5aef3348144d98cbfb4a1e0aa80f8"
+    },
+    {
+      "path": "assets/fonts/GoogleSansFlex-Light.ttf",
+      "sha1": "80a92f336ca7ffaea9a95f21c577c2fccf6b7265"
+    },
+    {
+      "path": "assets/fonts/GoogleSansFlex-Medium.ttf",
+      "sha1": "c61b5aabdd31f16521caaf2a01310d3ff4234286"
+    },
+    {
+      "path": "assets/fonts/GoogleSansFlex-Regular.ttf",
+      "sha1": "2fc359bdb0e6aea2eb758541635a2899559177c1"
+    },
+    {
+      "path": "assets/fonts/GoogleSansFlex-SemiBold.ttf",
+      "sha1": "002c924224c9ea5ec62cbb8c4bf38c78de1cad2c"
+    }
+  ]
+}
